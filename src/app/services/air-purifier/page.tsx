@@ -183,7 +183,7 @@ export default function AirPurifierPage() {
                 animation: "goldShimmer 3.5s linear infinite",
                 display: "inline-block",
               }}>
-                5-Stage Open Ambient Air Purification System
+                Open Ambient Air Purification System
               </div>
             </div>
           </div>
