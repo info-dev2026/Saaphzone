@@ -15,7 +15,11 @@ import type { NextRequest } from "next/server";
  * To re-enable: set it back to true and push again.
  * ─────────────────────────────────────────────────────────────────────────────
  */
+<<<<<<< HEAD
 const MAINTENANCE_MODE = false;
+=======
+const MAINTENANCE_MODE = true;
+>>>>>>> recover-history
 
 /** Paths that must always be accessible (assets, internals) */
 const BYPASS_PREFIXES = [
