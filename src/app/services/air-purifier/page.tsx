@@ -167,7 +167,7 @@ export default function AirPurifierPage() {
                 gap: "0.5rem",
               }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#FBBF24", boxShadow: "0 0 10px rgba(251,191,36,0.9)", display: "inline-block", animation: "pulseDot 2s infinite" }} />
-                World&apos;s First · Patented
+                India&apos;s First · Patented
               </div>
               <div style={{
                 fontSize: "1.1rem",
