@@ -5,13 +5,12 @@ import Services from "@/components/home/Services";
 import AboutPreview from "@/components/home/AboutPreview";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Projects from "@/components/home/Projects";
-import Testimonials from "@/components/home/Testimonials";
 import CTABanner from "@/components/home/CTABanner";
 
 export const metadata: Metadata = {
   title: "Saaphzone Technologies — Clean Air & Energy Solutions",
   description:
-    "Saaphzone Technologies delivers advanced environmental solutions — from air pollution control and solid waste management to BESS and renewable energy, engineered for India's industrial scale.",
+    "Saaphzone Technologies delivers advanced environmental solutions — from air pollution control to BESS and renewable energy, engineered for India's industrial scale.",
 };
 
 export default function HomePage() {
@@ -23,7 +22,6 @@ export default function HomePage() {
       <AboutPreview />
       <WhyChooseUs />
       <Projects />
-      <Testimonials />
       <CTABanner />
     </>
   );

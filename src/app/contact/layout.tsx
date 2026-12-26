@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Saaphzone Technologies",
     description:
-      "Reach out to our clean-tech experts for solid waste management, air pollution control, BESS, and solar & wind energy projects.",
+      "Reach out to our clean-tech experts for air pollution control, BESS, and solar & wind energy projects.",
   },
 };
 

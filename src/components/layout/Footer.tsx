@@ -34,7 +34,6 @@ const YoutubeIcon = () => (
 );
 
 const FOOTER_SERVICES = [
-  { label: "Solid Waste Management", href: "/services/solid-waste" },
   { label: "Air Pollution", href: "/services/air-pollution" },
   { label: "SPM (Dust Analyzer)", href: "/services/air-pollution/spm" },
   { label: "MAAPS (Air Purifier)", href: "/services/air-pollution/maaps" },
@@ -120,8 +119,7 @@ export default function Footer() {
               </div>
             </Link>
             <p style={{ fontSize: "0.9rem", lineHeight: 1.7, marginBottom: "1.5rem" }}>
-              Advanced clean-tech solutions for pollution mitigation, waste
-              management, and renewable energy across India.
+              Advanced clean-tech solutions for pollution mitigation and renewable energy across India.
             </p>
             <div style={{ display: "flex", gap: "0.625rem" }}>
               {SOCIALS.map(({ Icon, href, label }) => (
@@ -258,7 +256,7 @@ export default function Footer() {
               {[
                 {
                   Icon: MapPin,
-                  text: "Plot No. 80, 1st Floor, Udyog Vihar Phase 1, Gurugram, Haryana, India",
+                  text: "E-149, Phase 2, Mangolpuri Industrial Area, Delhi-110083, India",
                 },
                 { Icon: Phone, text: "+91 98182 19904" },
                 { Icon: Mail, text: "sales@saaphzone.com" },

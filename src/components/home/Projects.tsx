@@ -96,15 +96,6 @@ const PROJECTS = [
     metric: "IP68 Submersible",
     href: "/services/pollution-monitoring/flow-meter"
   },
-  {
-    category: "Waste Management",
-    categoryColor: "var(--brand-500)",
-    title: "Waste-to-Energy Plant",
-    description: "Designed and commissioned a waste processing facility converting MSW to compost and energy pellets.",
-    image: "/project-waste-energy.png",
-    metric: "15 TPD Capacity",
-    href: "/services/solid-waste"
-  },
 ];
 
 export default function Projects() {
@@ -191,7 +182,6 @@ export default function Projects() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
             >
               <Link href={project.href} className="project-card">
-                {/* Image Container — TALLER + CONTAIN */}
                 <div style={{ position: "relative", width: "100%", height: "320px", overflow: "hidden", background: "var(--surface-canvas)", padding: "16px" }}>
                   <Image
                     src={project.image}

@@ -4,7 +4,6 @@ import Services from "@/components/home/Services";
 import AboutPreview from "@/components/home/AboutPreview";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import Projects from "@/components/home/Projects";
-import Testimonials from "@/components/home/Testimonials";
 import CTABanner from "@/components/home/CTABanner";
 
 export const metadata: Metadata = {
@@ -41,7 +40,6 @@ export default function PreviewPage() {
       <AboutPreview />
       <WhyChooseUs />
       <Projects />
-      <Testimonials />
       <CTABanner />
     </>
   );

@@ -31,7 +31,6 @@ const faqs = [
   { q: "Do you offer white-labeled dashboards?", a: "Yes. We can customize the user interface with your corporate branding and logo, and host it on your custom domain." },
   { q: "What is the typical software development timeline?", a: "A standard telemetry dashboard or custom ESG reporting portal takes between 8 to 12 weeks to design, develop, and integrate. We also offer pre-built modules for quicker setups." },
 ];
-
 export default function SoftwareDevelopmentPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   return (
@@ -177,9 +176,6 @@ export default function SoftwareDevelopmentPage() {
             <div style={{ display: "flex", gap: "1rem", justifyContent: "center", flexWrap: "wrap" }}>
               <Link href="/contact" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.875rem 2rem", background: "white", color: "#1d4ed8", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "1rem", fontFamily: "'Plus Jakarta Sans',sans-serif", transition: "all .25s ease" }} onMouseEnter={e => { (e.currentTarget as HTMLAnchorElement).style.transform = "translateY(-2px)"; }} onMouseLeave={e => { (e.currentTarget as HTMLAnchorElement).style.transform = "translateY(0)"; }}>
                 Contact Us <ArrowRight size={18} />
-              </Link>
-              <Link href="/services/solid-waste" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", padding: "0.875rem 2rem", background: "transparent", color: "white", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "1rem", fontFamily: "'Plus Jakarta Sans',sans-serif", border: "1.5px solid rgba(255,255,255,.4)", transition: "all .25s ease" }} onMouseEnter={e => { (e.currentTarget as HTMLAnchorElement).style.background = "rgba(255,255,255,.1)"; }} onMouseLeave={e => { (e.currentTarget as HTMLAnchorElement).style.background = "transparent"; }}>
-                Explore Other Services
               </Link>
             </div>
           </motion.div>

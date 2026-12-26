@@ -14,8 +14,9 @@ type FormData = {
 
 type FormErrors = Partial<Record<keyof FormData, string>>;
 
+
+
 const INQUIRY_TYPES = [
-  "Solid Waste Management",
   "Air Pollution Control",
   "BESS (Battery Energy Storage)",
   "Solar & Wind Energy",
@@ -23,6 +24,7 @@ const INQUIRY_TYPES = [
   "Partnership / Collaboration",
   "General Inquiry",
 ];
+
 
 function validate(data: FormData): FormErrors {
   const errors: FormErrors = {};
@@ -713,11 +715,11 @@ export default function ContactPage() {
             <div className="cp-info-card">
               <div className="cp-info-card-title">Our Office</div>
               <div className="cp-info-card-sub">
-                Reach us directly or visit our registered office in Gurugram, Haryana.
+                Reach us directly or visit our registered office in Mangolpuri Industrial Area, Delhi.
               </div>
 
               {[
-                { icon: <MapPin size={17} color="#38bdf8" />, label: "Address", value: "Plot No. 80, 1st Floor, Udyog Vihar Phase 1, Gurugram, Haryana 122016" },
+                { icon: <MapPin size={17} color="#38bdf8" />, label: "Address", value: "E-149, Phase 2, Mangolpuri Industrial Area, Delhi-110083" },
                 { icon: <Phone size={17} color="#38bdf8" />, label: "Phone", value: "+91 98182 19904" },
                 { icon: <Mail size={17} color="#38bdf8" />, label: "Email", value: "sales@saaphzone.com" },
                 { icon: <Clock size={17} color="#38bdf8" />, label: "Business Hours", value: "Mon – Sat: 10:00 AM – 6:00 PM IST" },
@@ -747,8 +749,8 @@ export default function ContactPage() {
             {/* Google Maps embed */}
             <div className="cp-map-card">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.3688!2d77.0888!3d28.4959!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d582e38859%3A0x2cf5fe8e5c64b1e0!2sUdyog%20Vihar%20Phase%201%2C%20Sector%2020%2C%20Gurugram!5e0!3m2!1sen!2sin!4v1700000000000"
-                title="Saaphzone Technologies Office Location"
+                src="https://www.google.com/maps?q=E-149%2C%20Phase%202%2C%20Mangolpuri%20Industrial%20Area%2C%20Delhi%20110083&output=embed"
+                title="Saaphzone Technologies Office Location - Delhi"
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

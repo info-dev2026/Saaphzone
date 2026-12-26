@@ -817,7 +817,7 @@ export default function MaintenancePage() {
               animationDelay: "0.8s",
             }}
           >
-            © {new Date().getFullYear()} Saaphzone Technologies Pvt. Ltd. · Gurugram, Haryana, India
+            © {new Date().getFullYear()} Saaphzone Technologies Pvt. Ltd. · Mangolpuri Industrial Area, Delhi, India
           </p>
         </div>
       </main>

@@ -4,20 +4,18 @@ import { useState, useCallback, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Recycle, Wind, BatteryFull, Sun, ArrowRight, ChevronLeft, ChevronRight, Zap, Activity, Droplet } from "lucide-react";
+import {
+  Wind,
+  BatteryFull,
+  Sun,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  Zap,
+  Activity,
+} from "lucide-react";
 
 const SERVICES = [
-  {
-    id: "waste-management",
-    Icon: Recycle,
-    title: "Waste Management",
-    tagline: "Waste. Reimagined.",
-    description:
-      "End-to-end waste processing — collection, segregation, treatment, and safe disposal systems for industries and municipalities.",
-    href: "/services/solid-waste",
-    accent: "var(--brand-500)",
-    image: "/project-waste-energy.png",
-  },
   {
     id: "ev-chargers",
     Icon: Zap,
@@ -131,24 +129,67 @@ export default function Services() {
         style={{
           position: "absolute",
           inset: 0,
-          backgroundImage: "radial-gradient(var(--brand-100) 1px, transparent 1px)",
+          backgroundImage:
+            "radial-gradient(var(--brand-100) 1px, transparent 1px)",
           backgroundSize: "40px 40px",
           opacity: 0.4,
           pointerEvents: "none",
         }}
       />
 
-      <div style={{ position: "relative", zIndex: 1, maxWidth: "1280px", margin: "0 auto", padding: "0 1.25rem" }}>
+      <div
+        style={{
+          position: "relative",
+          zIndex: 1,
+          maxWidth: "1280px",
+          margin: "0 auto",
+          padding: "0 1.25rem",
+        }}
+      >
         <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
-          <div style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem", background: "var(--brand-50)", color: "var(--brand-600)", fontSize: "0.75rem", fontWeight: 700, padding: "0.35rem 0.9rem", borderRadius: "100px", letterSpacing: "0.09em", textTransform: "uppercase", marginBottom: "1rem", fontFamily: "'Plus Jakarta Sans', sans-serif", border: "1px solid var(--brand-100)" }}>
+          <div
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "0.5rem",
+              background: "var(--brand-50)",
+              color: "var(--brand-600)",
+              fontSize: "0.75rem",
+              fontWeight: 700,
+              padding: "0.35rem 0.9rem",
+              borderRadius: "100px",
+              letterSpacing: "0.09em",
+              textTransform: "uppercase",
+              marginBottom: "1rem",
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
+              border: "1px solid var(--brand-100)",
+            }}
+          >
             Our Services
           </div>
-          <h2 style={{ fontSize: "clamp(1.75rem, 4vw, 2.75rem)", fontWeight: 900, color: "var(--ink-900)", fontFamily: "'Plus Jakarta Sans', sans-serif", letterSpacing: "-0.025em" }}>
+          <h2
+            style={{
+              fontSize: "clamp(1.75rem, 4vw, 2.75rem)",
+              fontWeight: 900,
+              color: "var(--ink-900)",
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
+              letterSpacing: "-0.025em",
+            }}
+          >
             Solutions for a Sustainable Future
           </h2>
         </div>
 
-        <div style={{ position: "relative", height: "550px", display: "flex", alignItems: "center", justifyContent: "center", perspective: "1200px" }}>
+        <div
+          style={{
+            position: "relative",
+            height: "550px",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            perspective: "1200px",
+          }}
+        >
           <AnimatePresence initial={false} custom={direction}>
             {[-2, -1, 0, 1, 2].map((offset) => {
               const index = getIndex(offset);
@@ -169,7 +210,10 @@ export default function Services() {
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity, scale, x: xPos, rotateY, zIndex }}
                   exit={{ opacity: 0, scale: 0.8 }}
-                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{
+                    duration: 0.5,
+                    ease: [0.16, 1, 0.3, 1],
+                  }}
                   style={{
                     position: "absolute",
                     width: "340px",
@@ -177,13 +221,24 @@ export default function Services() {
                     pointerEvents: isCenter ? "auto" : "none",
                   }}
                 >
-                  <Link href={service.href} style={{ textDecoration: "none", display: "block", height: "100%" }}>
+                  <Link
+                    href={service.href}
+                    style={{
+                      textDecoration: "none",
+                      display: "block",
+                      height: "100%",
+                    }}
+                  >
                     <div
                       style={{
                         background: "#ffffff",
                         borderRadius: "24px",
-                        border: isCenter ? `2px solid ${service.accent}` : "1px solid var(--border-light)",
-                        boxShadow: isCenter ? "0 24px 60px rgba(99,102,241,0.15)" : "0 10px 30px rgba(0,0,0,0.05)",
+                        border: isCenter
+                          ? `2px solid ${service.accent}`
+                          : "1px solid var(--border-light)",
+                        boxShadow: isCenter
+                          ? "0 24px 60px rgba(99,102,241,0.15)"
+                          : "0 10px 30px rgba(0,0,0,0.05)",
                         overflow: "hidden",
                         height: "100%",
                         display: "flex",
@@ -191,8 +246,15 @@ export default function Services() {
                         transition: "all 0.3s ease",
                       }}
                     >
-                      {/* IMAGE CONTAINER — TALLER + CONTAIN */}
-                      <div style={{ position: "relative", width: "100%", height: "240px", background: "var(--surface-canvas)", padding: "12px" }}>
+                      <div
+                        style={{
+                          position: "relative",
+                          width: "100%",
+                          height: "240px",
+                          background: "var(--surface-canvas)",
+                          padding: "12px",
+                        }}
+                      >
                         <Image
                           src={service.image}
                           alt={service.title}
@@ -219,17 +281,59 @@ export default function Services() {
                         </div>
                       </div>
 
-                      <div style={{ padding: "1.5rem", display: "flex", flexDirection: "column", flexGrow: 1 }}>
-                        <div style={{ fontSize: "0.75rem", fontWeight: 700, color: service.accent, textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: "0.5rem" }}>
+                      <div
+                        style={{
+                          padding: "1.5rem",
+                          display: "flex",
+                          flexDirection: "column",
+                          flexGrow: 1,
+                        }}
+                      >
+                        <div
+                          style={{
+                            fontSize: "0.75rem",
+                            fontWeight: 700,
+                            color: service.accent,
+                            textTransform: "uppercase",
+                            letterSpacing: "0.05em",
+                            marginBottom: "0.5rem",
+                          }}
+                        >
                           {service.tagline}
                         </div>
-                        <h3 style={{ fontSize: "1.25rem", fontWeight: 800, color: "var(--ink-900)", marginBottom: "0.75rem", fontFamily: "'Plus Jakarta Sans', sans-serif", lineHeight: 1.25 }}>
+                        <h3
+                          style={{
+                            fontSize: "1.25rem",
+                            fontWeight: 800,
+                            color: "var(--ink-900)",
+                            marginBottom: "0.75rem",
+                            fontFamily: "'Plus Jakarta Sans', sans-serif",
+                            lineHeight: 1.25,
+                          }}
+                        >
                           {service.title}
                         </h3>
-                        <p style={{ fontSize: "0.9rem", color: "var(--ink-500)", lineHeight: 1.6, flexGrow: 1 }}>
+                        <p
+                          style={{
+                            fontSize: "0.9rem",
+                            color: "var(--ink-500)",
+                            lineHeight: 1.6,
+                            flexGrow: 1,
+                          }}
+                        >
                           {service.description}
                         </p>
-                        <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", color: service.accent, fontWeight: 700, fontSize: "0.9rem", marginTop: "1rem" }}>
+                        <div
+                          style={{
+                            display: "flex",
+                            alignItems: "center",
+                            gap: "0.5rem",
+                            color: service.accent,
+                            fontWeight: 700,
+                            fontSize: "0.9rem",
+                            marginTop: "1rem",
+                          }}
+                        >
                           Explore Service <ArrowRight size={16} />
                         </div>
                       </div>
@@ -241,27 +345,47 @@ export default function Services() {
           </AnimatePresence>
         </div>
 
-        <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: "1rem", marginTop: "2rem" }}>
+        <div
+          style={{
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            gap: "1rem",
+            marginTop: "2rem",
+          }}
+        >
           <button
             onClick={prev}
             aria-label="Previous service"
             style={{
-              width: "48px", height: "48px", borderRadius: "50%", background: "#ffffff",
-              border: "1.5px solid var(--border-light)", display: "flex", alignItems: "center", justifyContent: "center",
-              cursor: "pointer", transition: "all 0.2s", color: "var(--ink-700)",
+              width: "48px",
+              height: "48px",
+              borderRadius: "50%",
+              background: "#ffffff",
+              border: "1.5px solid var(--border-light)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              cursor: "pointer",
+              transition: "all 0.2s",
+              color: "var(--ink-700)",
             }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--brand-500)";
-              (e.currentTarget as HTMLButtonElement).style.color = "var(--brand-500)";
+              (e.currentTarget as HTMLButtonElement).style.borderColor =
+                "var(--brand-500)";
+              (e.currentTarget as HTMLButtonElement).style.color =
+                "var(--brand-500)";
             }}
             onMouseLeave={(e) => {
-              (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--border-light)";
-              (e.currentTarget as HTMLButtonElement).style.color = "var(--ink-700)";
+              (e.currentTarget as HTMLButtonElement).style.borderColor =
+                "var(--border-light)";
+              (e.currentTarget as HTMLButtonElement).style.color =
+                "var(--ink-700)";
             }}
           >
             <ChevronLeft size={20} />
           </button>
-          
+
           <div style={{ display: "flex", gap: "0.5rem" }}>
             {SERVICES.map((_, i) => (
               <button
@@ -272,7 +396,10 @@ export default function Services() {
                   width: active === i ? "24px" : "8px",
                   height: "8px",
                   borderRadius: "100px",
-                  background: active === i ? "var(--brand-500)" : "var(--border-strong)",
+                  background:
+                    active === i
+                      ? "var(--brand-500)"
+                      : "var(--border-strong)",
                   border: "none",
                   cursor: "pointer",
                   transition: "all 0.3s ease",
@@ -285,17 +412,29 @@ export default function Services() {
             onClick={next}
             aria-label="Next service"
             style={{
-              width: "48px", height: "48px", borderRadius: "50%", background: "#ffffff",
-              border: "1.5px solid var(--border-light)", display: "flex", alignItems: "center", justifyContent: "center",
-              cursor: "pointer", transition: "all 0.2s", color: "var(--ink-700)",
+              width: "48px",
+              height: "48px",
+              borderRadius: "50%",
+              background: "#ffffff",
+              border: "1.5px solid var(--border-light)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              cursor: "pointer",
+              transition: "all 0.2s",
+              color: "var(--ink-700)",
             }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--brand-500)";
-              (e.currentTarget as HTMLButtonElement).style.color = "var(--brand-500)";
+              (e.currentTarget as HTMLButtonElement).style.borderColor =
+                "var(--brand-500)";
+              (e.currentTarget as HTMLButtonElement).style.color =
+                "var(--brand-500)";
             }}
             onMouseLeave={(e) => {
-              (e.currentTarget as HTMLButtonElement).style.borderColor = "var(--border-light)";
-              (e.currentTarget as HTMLButtonElement).style.color = "var(--ink-700)";
+              (e.currentTarget as HTMLButtonElement).style.borderColor =
+                "var(--border-light)";
+              (e.currentTarget as HTMLButtonElement).style.color =
+                "var(--ink-700)";
             }}
           >
             <ChevronRight size={20} />

@@ -5,7 +5,7 @@ export const COMPANY = {
     "Saaphzone Technologies delivers advanced environmental solutions — from pollution control to renewable energy systems.",
   email: "sales@saaphzone.com",
   phone: "+91 98182 19904",
-  address: "Plot No. 80, 1st Floor, Udyog Vihar Phase 1, Gurugram, Haryana, India",
+  address: "E-149, phase 2, Mangolpuri Industrial area, Delhi-110083",
   founded: "2018",
   website: "https://www.saaphzone.com",
 };
@@ -23,7 +23,6 @@ export const NAV_LINKS = [
     label: "Services",
     href: "#",
     children: [
-      { label: "Solid Waste Management", href: "/services/solid-waste" },
       {
         label: "Air Pollution",
         href: "/services/air-pollution",
@@ -41,15 +40,6 @@ export const NAV_LINKS = [
 ];
 
 export const SERVICES = [
-  {
-    id: "solid-waste",
-    icon: "Recycle",
-    title: "Solid Waste Management",
-    description:
-      "End-to-end solid waste processing solutions — collection, segregation, treatment, and safe disposal systems for industries and municipalities.",
-    href: "/services/solid-waste",
-    color: "from-blue-50 to-blue-100",
-  },
   {
     id: "air-pollution",
     icon: "Wind",
@@ -123,45 +113,12 @@ export const WHY_CHOOSE_US = [
   },
 ];
 
-export const TESTIMONIALS = [
-  {
-    name: "Anil Mehta",
-    company: "Mehta Steel Industries",
-    quote:
-      "Saaphzone's air pollution control system brought our emission levels well within CPCB norms. Their team was professional and efficient throughout the project.",
-  },
-  {
-    name: "Priya Nair",
-    company: "GreenBuild Constructions",
-    quote:
-      "The solid waste management solution installed by Saaphzone has significantly reduced our landfill dependency. Excellent ROI within the first year.",
-  },
-  {
-    name: "Rajesh Gupta",
-    company: "Apex Chemicals Ltd.",
-    quote:
-      "From consultation to commissioning, the BESS project was seamlessly managed. Our energy costs dropped by 30% in the first six months.",
-  },
-  {
-    name: "Sneha Patel",
-    company: "Suncrest Agro Industries",
-    quote:
-      "Our 2 MW solar plant by Saaphzone has been generating clean energy consistently. The monitoring dashboard keeps us informed at all times.",
-  },
-];
-
 export const PROJECTS = [
   {
     category: "Air Pollution Control",
     title: "Dust Suppression System — Cement Plant, Rajasthan",
     description:
       "Installed a multi-stage ESP and wet scrubber system, reducing particulate matter by 94% across 4 production lines.",
-  },
-  {
-    category: "Solid Waste Management",
-    title: "Waste-to-Energy Plant — Municipal Corporation, UP",
-    description:
-      "Designed and commissioned a 15 TPD waste processing facility converting MSW to compost and energy pellets.",
   },
   {
     category: "Solar & Wind Energy",

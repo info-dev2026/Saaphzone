@@ -12,7 +12,6 @@ const NAV_LINKS = [
     label: "Services",
     href: "#",
     children: [
-      { label: "Waste Management", href: "/services/solid-waste" },
       { label: "EV Chargers", href: "/services/chargers" },
       { label: "BESS", href: "/services/bess" },
       { label: "Solar & Wind Energy", href: "/services/solar-wind" },

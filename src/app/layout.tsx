@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | Saaphzone Technologies",
   },
   description:
-    "Saaphzone Technologies delivers advanced environmental solutions — from air pollution control and solid waste management to BESS and renewable energy, engineered for India's industrial scale.",
+    "Saaphzone Technologies delivers advanced environmental solutions — from air pollution control to BESS and renewable energy, engineered for India's industrial scale.",
 };
 
 export default function RootLayout({

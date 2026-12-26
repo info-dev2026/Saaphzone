@@ -91,7 +91,7 @@ export default function AboutPreview() {
             </h2>
 
             <p style={{ fontSize: "1rem", color: "rgba(255,255,255,0.55)", lineHeight: 1.8, marginBottom: "1rem" }}>
-              Saaphzone Technologies is a leading environmental solutions company headquartered in Gurugram, Haryana. We help industries meet regulatory compliance while significantly reducing their environmental footprint.
+              Saaphzone Technologies is a leading environmental solutions company headquartered in Mangolpuri Industrial Area, Delhi. We help industries meet regulatory compliance while significantly reducing their environmental footprint.
             </p>
             <p style={{ fontSize: "1rem", color: "rgba(255,255,255,0.55)", lineHeight: 1.8, marginBottom: "2rem" }}>
               From cement plants and steel mills to municipalities and solar farms, our solutions span the full spectrum of clean technology — backed by 350+ successful projects.
