@@ -92,7 +92,7 @@ export default function Navbar() {
           }}
         >
           <Image
-            src="/Saaphzone_logo.png"
+            src="/Saaphzone_logo.jpeg"
             alt="Saaphzone Technologies"
             width={260}
             height={76}
