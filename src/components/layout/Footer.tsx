@@ -55,11 +55,11 @@ const FacebookIcon = () => (
 );
 
 const FOOTER_SERVICES = [
-{ label: "Air Pollution", href: "/services/air-pollution" },
+{ label: "Air Purifier", href: "/services/air-pollution" },
 { label: "SPM (Dust Analyzer)", href: "/services/air-pollution/spm" },
 { label: "BESS", href: "/services/bess" },
 { label: "Solar & Wind Energy", href: "/services/solar-wind" },
-{ label: "Software Development", href: "/services/software-development" },
+{ label: "EV Charger", href: "/services/software-development" },
 ];
 
 const FOOTER_COMPANY = [
@@ -136,7 +136,7 @@ flexShrink: 0,
 }}
 >
 <Image
-src="/Saaphzone_logo.png"
+src="/Saaphzone_logo.jpeg"
 alt="Saaphzone Technologies"
 width={76}
 height={76}
@@ -416,3 +416,4 @@ marginRight: "-10px",
 
 );
 }
+

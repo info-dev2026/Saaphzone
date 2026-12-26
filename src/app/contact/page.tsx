@@ -17,10 +17,10 @@ type FormErrors = Partial<Record<keyof FormData, string>>;
 
 
 const INQUIRY_TYPES = [
-  "Air Pollution Control",
+  "Air Purifier",
   "BESS (Battery Energy Storage)",
   "Solar & Wind Energy",
-  "Software Development",
+  "EV Charger",
   "Partnership / Collaboration",
   "General Inquiry",
 ];
@@ -921,3 +921,4 @@ export default function ContactPage() {
     </div>
   );
 }
+

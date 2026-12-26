@@ -24,7 +24,7 @@ export const NAV_LINKS = [
     href: "#",
     children: [
       {
-        label: "Air Pollution",
+        label: "Air Purifier",
         href: "/services/air-pollution",
         children: [
           { label: "SPM (Dust Analyzer)", href: "/services/air-pollution/spm" },
@@ -32,7 +32,7 @@ export const NAV_LINKS = [
       },
       { label: "BESS", href: "/services/bess" },
       { label: "Solar & Wind Energy", href: "/services/solar-wind" },
-      { label: "Software Development", href: "/services/software-development" },
+      { label: "EV Charger", href: "/services/software-development" },
     ],
   },
   { label: "About Us", href: "/about" },
@@ -43,7 +43,7 @@ export const SERVICES = [
   {
     id: "air-pollution",
     icon: "Wind",
-    title: "Air Pollution",
+    title: "Air Purifier",
     description:
       "Advanced filtration, scrubbing and dust-collection systems that bring industrial emissions below regulatory limits.",
     href: "/services/air-pollution",
@@ -70,7 +70,7 @@ export const SERVICES = [
   {
     id: "software-development",
     icon: "Code",
-    title: "Software Development",
+    title: "EV Charger",
     description:
       "Custom environmental tracking software, IoT telemetry integration, and enterprise compliance reporting dashboards.",
     href: "/services/software-development",
@@ -115,7 +115,7 @@ export const WHY_CHOOSE_US = [
 
 export const PROJECTS = [
   {
-    category: "Air Pollution Control",
+    category: "Air Purifier",
     title: "Dust Suppression System — Cement Plant, Rajasthan",
     description:
       "Installed a multi-stage ESP and wet scrubber system, reducing particulate matter by 94% across 4 production lines.",

@@ -55,7 +55,7 @@ export default function SoftwareDevelopmentPage() {
               <span style={{ fontSize: "0.825rem", fontWeight: 600, color: "#1d4ed8", fontFamily: "'Plus Jakarta Sans',sans-serif" }}>Our Services</span>
             </div>
             <h1 className="sd-hero-h1" style={{ fontSize: "clamp(2rem,4.5vw,3rem)", fontWeight: 800, color: "#0f172a", fontFamily: "'Plus Jakarta Sans',sans-serif", letterSpacing: "-0.02em", maxWidth: 680, marginBottom: "1.25rem" }}>
-              Software Development
+              EV Charger
             </h1>
             <p className="sd-hero-p" style={{ fontSize: "1.125rem", color: "#475569", lineHeight: 1.75, maxWidth: 600, marginBottom: "2rem" }}>
               Custom environmental tracking software, IoT telemetry integration, and enterprise compliance reporting dashboards tailored for modern green enterprises and smart cities.
@@ -184,3 +184,4 @@ export default function SoftwareDevelopmentPage() {
     </div>
   );
 }
+

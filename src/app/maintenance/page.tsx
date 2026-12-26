@@ -360,7 +360,7 @@ export default function MaintenancePage() {
             }}
           >
             <Image
-              src="/Saaphzone_logo.png"
+              src="/Saaphzone_logo.jpeg"
               alt="Saaphzone Technologies"
               width={80}
               height={80}

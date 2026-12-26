@@ -5,11 +5,11 @@ import CustomCursor from "@/components/layout/CustomCursor";
 import PageTransition from "@/components/layout/PageTransition";
 
 export const metadata: Metadata = {
-  title: "Software Development",
+  title: "EV Charger",
   description:
     "Custom environmental tracking software, IoT telemetry integration, enterprise compliance reporting dashboards, and ESG portals. Built for industries and smart cities.",
   openGraph: {
-    title: "Software Development | Saaphzone Technologies",
+    title: "EV Charger | Saaphzone Technologies",
     description:
       "Custom software and IoT telemetry solutions for environmental monitoring, ESG compliance, and real-time industrial telemetry.",
   },
@@ -27,3 +27,4 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     </div>
   );
 }
+

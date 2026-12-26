@@ -544,15 +544,15 @@ function HeroImage() {
             </filter>
             {/* Turbine spin animation */}
             <style>{`
-              @keyframes spin { from { transform-origin: center; transform: rotate(0deg); } to { transform-origin: center; transform: rotate(360deg); } }
-              @keyframes spinR { from { transform-origin: center; transform: rotate(0deg); } to { transform-origin: center; transform: rotate(-360deg); } }
+              @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+              @keyframes spinR { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
               @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
               @keyframes pulseGlow { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
               @keyframes dash { to { stroke-dashoffset: -40; } }
               @keyframes rise { 0% { opacity: 0; transform: translateY(8px); } 60% { opacity: 1; } 100% { opacity: 0; transform: translateY(-24px); } }
-              .blade1 { animation: spin 4s linear infinite; }
-              .blade2 { animation: spin 6s linear infinite; }
-              .blade3 { animation: spinR 5s linear infinite; }
+              .blade1 { transform-box: view-box; transform-origin: 90px 180px; animation: spin 4s linear infinite; }
+              .blade2 { transform-box: view-box; transform-origin: 410px 165px; animation: spin 6s linear infinite; }
+              .blade3 { transform-box: view-box; transform-origin: 480px 195px; animation: spinR 5s linear infinite; }
               .floatEl { animation: float 4s ease-in-out infinite; }
               .glowPulse { animation: pulseGlow 2.5s ease-in-out infinite; }
               .energyFlow { stroke-dasharray: 8 6; animation: dash 1.4s linear infinite; }

@@ -68,7 +68,7 @@ export default function WelcomeSplash() {
           }}
         >
           <Image
-            src="/Saaphzone_logo.png"
+            src="/Saaphzone_logo.jpeg"
             alt="Saaphzone Technologies"
             width={72}
             height={72}
