@@ -74,7 +74,7 @@ export default function Navbar() {
         }}
       >
         <Link href="/" aria-label="Saaphzone Technologies Home" style={{ display: "flex", alignItems: "center", gap: "0px", textDecoration: "none", flexShrink: 0 }}>
-          <Image src="/Saaphzone logo.png" alt="Saaphzone Technologies" width={76} height={76} className="navbar-logo-img" style={{ objectFit: "contain", background: "none", flexShrink: 0 }} priority loading="eager" />
+          <Image src="/Saaphzone_logo.png" alt="Saaphzone Technologies" width={76} height={76} className="navbar-logo-img" style={{ objectFit: "contain", background: "none", flexShrink: 0 }} priority loading="eager" />
           <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.15, flexShrink: 0 }}>
             <span className="navbar-logo-text-title" style={{ fontWeight: 800, color: "#0f172a", fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif", letterSpacing: "-0.02em" }}>Saaphzone</span>
             <span className="navbar-logo-text-subtitle" style={{ fontWeight: 600, color: "#64748b", fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif", letterSpacing: "0.22em", textTransform: "uppercase" }}>Technologies</span>

@@ -136,7 +136,7 @@ flexShrink: 0,
 }}
 >
 <Image
-src="/Saaphzone logo.png"
+src="/Saaphzone_logo.png"
 alt="Saaphzone Technologies"
 width={76}
 height={76}

@@ -10,11 +10,11 @@ export default function WelcomeSplash() {
   useEffect(() => {
     setMounted(true);
 
-    // 5 seconds before hiding
+    // 2.5 seconds before hiding
     const timer = setTimeout(() => {
       setVisible(false);
       sessionStorage.setItem("saaphzone:splash", "1");
-    }, 5000);
+    }, 2500);
 
     return () => clearTimeout(timer);
   }, []);
@@ -68,7 +68,7 @@ export default function WelcomeSplash() {
           }}
         >
           <Image
-            src="/Saaphzone logo.png"
+            src="/Saaphzone_logo.png"
             alt="Saaphzone Technologies"
             width={72}
             height={72}
@@ -138,7 +138,7 @@ export default function WelcomeSplash() {
               height: "100%",
               background: "linear-gradient(90deg, #818cf8, #6366f1)",
               borderRadius: "9999px",
-              animation: "splashProgress 5s linear forwards",
+              animation: "splashProgress 2.5s linear forwards",
             }}
           />
         </div>

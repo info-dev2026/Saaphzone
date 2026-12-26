@@ -1,7 +1,6 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "framer-motion";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Zap } from "lucide-react";
 import { useRef } from "react";
@@ -29,7 +28,8 @@ function SplitWords({
               display: "inline-block",
               overflow: "hidden",
               verticalAlign: "bottom",
-              lineHeight: "inherit",
+              lineHeight: "1.2",
+              paddingBottom: "0.08em",
             }}
           >
             <motion.span
@@ -75,7 +75,7 @@ export default function Hero() {
         alignItems: "center",
         background:
           "linear-gradient(145deg, #020817 0%, #0c1a3a 45%, #0a2640 75%, #071428 100%)",
-        overflow: "hidden",
+        overflow: "visible",
         paddingTop: "80px",
       }}
     >
@@ -505,27 +505,213 @@ function HeroImage() {
           boxShadow:
             "0 32px 80px rgba(0,0,0,0.5), 0 4px 16px rgba(99,102,241,0.15)",
           zIndex: 1,
+          background: "linear-gradient(160deg, #060d1f 0%, #0a1a3a 50%, #071428 100%)",
+          height: 380,
         }}
       >
-        <Image
-          src="/hero-cleantech.png"
-          alt="Saaphzone clean technology facility with solar panels and wind turbines"
-          width={520}
-          height={380}
-          style={{ width: "100%", height: "auto", display: "block", objectFit: "cover" }}
-          priority
-        />
-        <div
-          style={{
-            position: "absolute",
-            bottom: 0,
-            left: 0,
-            right: 0,
-            height: "55%",
-            background: "linear-gradient(to top, rgba(2,8,23,0.75), transparent)",
-            pointerEvents: "none",
-          }}
-        />
+        {/* ── Illustrated clean-tech scene ── */}
+        <svg
+          viewBox="0 0 520 380"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          style={{ width: "100%", height: "100%", position: "absolute", inset: 0 }}
+          aria-hidden="true"
+        >
+          <defs>
+            {/* Sky gradient */}
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#060d1f" />
+              <stop offset="100%" stopColor="#0d2144" />
+            </linearGradient>
+            {/* Ground gradient */}
+            <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#0a2235" />
+              <stop offset="100%" stopColor="#050d1a" />
+            </linearGradient>
+            {/* Solar panel gradient */}
+            <linearGradient id="solar" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#1e40af" />
+              <stop offset="100%" stopColor="#3b82f6" />
+            </linearGradient>
+            {/* Glow filter */}
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <filter id="softglow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="8" result="blur" />
+              <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            {/* Turbine spin animation */}
+            <style>{`
+              @keyframes spin { from { transform-origin: center; transform: rotate(0deg); } to { transform-origin: center; transform: rotate(360deg); } }
+              @keyframes spinR { from { transform-origin: center; transform: rotate(0deg); } to { transform-origin: center; transform: rotate(-360deg); } }
+              @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+              @keyframes pulseGlow { 0%,100% { opacity: 0.6; } 50% { opacity: 1; } }
+              @keyframes dash { to { stroke-dashoffset: -40; } }
+              @keyframes rise { 0% { opacity: 0; transform: translateY(8px); } 60% { opacity: 1; } 100% { opacity: 0; transform: translateY(-24px); } }
+              .blade1 { animation: spin 4s linear infinite; }
+              .blade2 { animation: spin 6s linear infinite; }
+              .blade3 { animation: spinR 5s linear infinite; }
+              .floatEl { animation: float 4s ease-in-out infinite; }
+              .glowPulse { animation: pulseGlow 2.5s ease-in-out infinite; }
+              .energyFlow { stroke-dasharray: 8 6; animation: dash 1.4s linear infinite; }
+              .particleRise { animation: rise 3s ease-out infinite; }
+            `}</style>
+          </defs>
+
+          {/* Sky */}
+          <rect width="520" height="380" fill="url(#sky)" />
+
+          {/* Stars */}
+          {[[40,30],[90,18],[150,40],[200,15],[280,28],[340,12],[400,35],[460,20],[500,45],[70,55],[320,50],[480,60]].map(([x,y],i) => (
+            <circle key={i} cx={x} cy={y} r={Math.random()*1.2+0.5} fill="white" opacity={0.4+Math.random()*0.4} />
+          ))}
+
+          {/* Moon glow */}
+          <circle cx="440" cy="48" r="22" fill="#0d2144" />
+          <circle cx="450" cy="42" r="18" fill="#e2e8f0" opacity="0.9" filter="url(#softglow)" />
+          <circle cx="457" cy="38" r="14" fill="#f8fafc" opacity="0.95" />
+
+          {/* Distant city skyline silhouette */}
+          <g opacity="0.35">
+            <rect x="0"   y="210" width="30"  height="80"  fill="#0f2744" />
+            <rect x="10"  y="195" width="18"  height="15"  fill="#0f2744" />
+            <rect x="32"  y="220" width="22"  height="70"  fill="#0f2744" />
+            <rect x="56"  y="200" width="28"  height="90"  fill="#0f2744" />
+            <rect x="62"  y="188" width="10"  height="12"  fill="#0f2744" />
+            <rect x="86"  y="215" width="20"  height="75"  fill="#0f2744" />
+            <rect x="108" y="205" width="32"  height="85"  fill="#0f2744" />
+            <rect x="118" y="192" width="12"  height="13"  fill="#0f2744" />
+            <rect x="142" y="218" width="18"  height="72"  fill="#0f2744" />
+            <rect x="162" y="208" width="24"  height="82"  fill="#0f2744" />
+            <rect x="168" y="196" width="8"   height="12"  fill="#0f2744" />
+            {/* Lit windows */}
+            {[[15,215],[60,208],[65,220],[90,222],[112,210],[120,200],[165,218]].map(([wx,wy],i) => (
+              <rect key={i} x={wx} y={wy} width="4" height="3" fill="#6366f1" opacity="0.7" />
+            ))}
+          </g>
+
+          {/* Ground / terrain */}
+          <ellipse cx="260" cy="360" rx="300" ry="60" fill="url(#ground)" />
+          <rect x="0" y="300" width="520" height="80" fill="url(#ground)" />
+
+          {/* Rolling hills */}
+          <ellipse cx="130" cy="310" rx="160" ry="30" fill="#0a1e35" opacity="0.7" />
+          <ellipse cx="390" cy="315" rx="180" ry="28" fill="#0a1e35" opacity="0.6" />
+
+          {/* ── Wind turbines ── */}
+          {/* Turbine 1 — left */}
+          <g>
+            <line x1="90" y1="180" x2="90" y2="310" stroke="#1e3a5f" strokeWidth="4" strokeLinecap="round" />
+            <g className="blade1" style={{ transformOrigin: "90px 180px" }}>
+              <line x1="90" y1="180" x2="90" y2="130" stroke="#3b82f6" strokeWidth="3.5" strokeLinecap="round" />
+              <line x1="90" y1="180" x2="130" y2="202" stroke="#3b82f6" strokeWidth="3.5" strokeLinecap="round" />
+              <line x1="90" y1="180" x2="50" y2="202" stroke="#3b82f6" strokeWidth="3.5" strokeLinecap="round" />
+            </g>
+            <circle cx="90" cy="180" r="5" fill="#6366f1" filter="url(#glow)" />
+          </g>
+          {/* Turbine 2 — right */}
+          <g>
+            <line x1="410" y1="165" x2="410" y2="300" stroke="#1e3a5f" strokeWidth="4" strokeLinecap="round" />
+            <g className="blade2" style={{ transformOrigin: "410px 165px" }}>
+              <line x1="410" y1="165" x2="410" y2="112" stroke="#818cf8" strokeWidth="3.5" strokeLinecap="round" />
+              <line x1="410" y1="165" x2="456" y2="191" stroke="#818cf8" strokeWidth="3.5" strokeLinecap="round" />
+              <line x1="410" y1="165" x2="364" y2="191" stroke="#818cf8" strokeWidth="3.5" strokeLinecap="round" />
+            </g>
+            <circle cx="410" cy="165" r="5" fill="#818cf8" filter="url(#glow)" />
+          </g>
+          {/* Turbine 3 — far right small */}
+          <g opacity="0.6">
+            <line x1="480" y1="195" x2="480" y2="295" stroke="#1e3a5f" strokeWidth="3" strokeLinecap="round" />
+            <g className="blade3" style={{ transformOrigin: "480px 195px" }}>
+              <line x1="480" y1="195" x2="480" y2="158" stroke="#6366f1" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="480" y1="195" x2="512" y2="213" stroke="#6366f1" strokeWidth="2.5" strokeLinecap="round" />
+              <line x1="480" y1="195" x2="448" y2="213" stroke="#6366f1" strokeWidth="2.5" strokeLinecap="round" />
+            </g>
+            <circle cx="480" cy="195" r="4" fill="#6366f1" filter="url(#glow)" />
+          </g>
+
+          {/* ── Solar panel farm ── */}
+          {[0,1,2,3,4].map(i => (
+            <g key={i} transform={`translate(${175 + i * 28}, 262)`}>
+              {/* Panel frame */}
+              <rect x="0" y="0" width="22" height="14" rx="2" fill="url(#solar)" opacity="0.9" />
+              {/* Panel grid lines */}
+              <line x1="7" y1="0" x2="7" y2="14" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              <line x1="14" y1="0" x2="14" y2="14" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              <line x1="0" y1="7" x2="22" y2="7" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              {/* Shine */}
+              <rect x="1" y="1" width="6" height="4" rx="1" fill="white" opacity="0.12" />
+              {/* Support post */}
+              <line x1="11" y1="14" x2="11" y2="22" stroke="#1e3a5f" strokeWidth="2" />
+              <line x1="5" y1="22" x2="17" y2="22" stroke="#1e3a5f" strokeWidth="2" />
+            </g>
+          ))}
+          {/* Second row of panels, offset */}
+          {[0,1,2,3].map(i => (
+            <g key={i} transform={`translate(${189 + i * 28}, 285)`} opacity="0.75">
+              <rect x="0" y="0" width="22" height="14" rx="2" fill="url(#solar)" />
+              <line x1="7" y1="0" x2="7" y2="14" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              <line x1="14" y1="0" x2="14" y2="14" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              <line x1="0" y1="7" x2="22" y2="7" stroke="#1d4ed8" strokeWidth="0.6" opacity="0.5" />
+              <line x1="11" y1="14" x2="11" y2="20" stroke="#1e3a5f" strokeWidth="2" />
+              <line x1="5" y1="20" x2="17" y2="20" stroke="#1e3a5f" strokeWidth="2" />
+            </g>
+          ))}
+
+          {/* ── Energy flow lines ── */}
+          <path d="M90 310 Q180 290 260 300" stroke="#6366f1" strokeWidth="1.5" fill="none" strokeOpacity="0.5" className="energyFlow" />
+          <path d="M410 300 Q340 285 260 300" stroke="#818cf8" strokeWidth="1.5" fill="none" strokeOpacity="0.5" className="energyFlow" style={{ animationDelay: "0.7s" }} />
+          <path d="M260 300 Q260 290 260 240" stroke="#6366f1" strokeWidth="1.5" fill="none" strokeOpacity="0.4" className="energyFlow" style={{ animationDelay: "0.3s" }} />
+
+          {/* ── Central smart hub ── */}
+          <g className="floatEl" style={{ transformOrigin: "260px 240px" }}>
+            <rect x="230" y="218" width="60" height="44" rx="10" fill="#0d1f40" stroke="#6366f1" strokeWidth="1.5" strokeOpacity="0.8" />
+            <rect x="232" y="220" width="56" height="40" rx="8" fill="#0a1830" />
+            {/* Screen glow */}
+            <rect x="236" y="224" width="48" height="28" rx="5" fill="#111f3f" />
+            {/* Chart bars on screen */}
+            {[0,1,2,3,4].map(i => (
+              <rect key={i} x={239 + i*9} y={240 - [8,14,10,16,12][i]} width="6" height={[8,14,10,16,12][i]} rx="2" fill="#6366f1" opacity="0.8" />
+            ))}
+            {/* Screen shine */}
+            <rect x="236" y="224" width="22" height="8" rx="3" fill="white" opacity="0.04" />
+            {/* Hub label */}
+            <text x="260" y="270" textAnchor="middle" fill="#818cf8" fontSize="6" fontFamily="monospace" opacity="0.9">SMART HUB</text>
+            {/* Antenna */}
+            <line x1="260" y1="218" x2="260" y2="208" stroke="#6366f1" strokeWidth="1.5" />
+            <circle cx="260" cy="206" r="3" fill="#6366f1" className="glowPulse" filter="url(#glow)" />
+          </g>
+
+          {/* ── Air quality particles rising ── */}
+          {[[155, 240], [175, 255], [340, 245], [360, 258]].map(([px, py], i) => (
+            <circle key={i} cx={px} cy={py} r="2.5" fill="#34d399" opacity="0.7"
+              className="particleRise"
+              style={{ animationDelay: `${i * 0.8}s`, animationDuration: `${2.5 + i * 0.4}s` }} />
+          ))}
+
+          {/* ── AQI indicator orbs ── */}
+          <g filter="url(#glow)">
+            <circle cx="155" cy="145" r="18" fill="#052e16" stroke="#34d399" strokeWidth="1.5" opacity="0.9" />
+            <text x="155" y="142" textAnchor="middle" fill="#34d399" fontSize="7" fontWeight="bold" fontFamily="monospace">AQI</text>
+            <text x="155" y="153" textAnchor="middle" fill="#6ee7b7" fontSize="10" fontWeight="bold" fontFamily="monospace">24</text>
+          </g>
+          <g filter="url(#glow)">
+            <circle cx="365" cy="140" r="18" fill="#0c1a3a" stroke="#6366f1" strokeWidth="1.5" opacity="0.9" />
+            <text x="365" y="137" textAnchor="middle" fill="#818cf8" fontSize="7" fontWeight="bold" fontFamily="monospace">MW</text>
+            <text x="365" y="148" textAnchor="middle" fill="#a5b4fc" fontSize="10" fontWeight="bold" fontFamily="monospace">3.2</text>
+          </g>
+
+          {/* ── Bottom overlay fade ── */}
+          <defs>
+            <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor="#071428" stopOpacity="0" />
+              <stop offset="100%" stopColor="#071428" stopOpacity="0.85" />
+            </linearGradient>
+          </defs>
+          <rect x="0" y="260" width="520" height="120" fill="url(#fade)" />
+        </svg>
 
         {/* Live monitoring pill */}
         <motion.div
