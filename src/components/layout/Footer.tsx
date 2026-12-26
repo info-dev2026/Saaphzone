@@ -70,17 +70,17 @@ const FOOTER_COMPANY = [
 const SOCIALS = [
 {
 Icon: LinkedinIcon,
-href: "[https://www.linkedin.com/company/saaphzone-technologies/](https://www.linkedin.com/company/saaphzone-technologies/)",
+href: "https://www.linkedin.com/company/saaphzone-technologies/",
 label: "LinkedIn",
 },
 {
 Icon: InstagramIcon,
-href: "[https://www.instagram.com/saaphzonetechnologies?gwpx=am54a2RrOGVqNzly](https://www.instagram.com/saaphzonetechnologies?gwpx=am54a2RrOGVqNzly)",
+href: "https://www.instagram.com/saaphzonetechnologies?gwpx=am54a2RrOGVqNzly",
 label: "Instagram",
 },
 {
 Icon: FacebookIcon,
-href: "[https://www.facebook.com/share/1GGP6gsx9J/](https://www.facebook.com/share/1GGP6gsx9J/)",
+href: "https://www.facebook.com/share/1GGP6gsx9J/",
 label: "Facebook",
 },
 ];
