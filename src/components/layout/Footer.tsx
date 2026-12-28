@@ -360,7 +360,7 @@ marginRight: "-10px",
               Icon: MapPin,
               text: "E-149, Phase 2, Mangolpuri Industrial Area, Delhi-110083, India",
             },
-            { Icon: Phone, text: "+91 79828 33700", "9882810053"},
+            { Icon: Phone, text: "+91 79828 33700, 9882810053" },
             { Icon: Mail, text: "sales@saaphzone.com" },
           ].map(({ Icon, text }) => (
             <div
