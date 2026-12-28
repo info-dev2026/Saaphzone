@@ -135,26 +135,13 @@ marginBottom: "1rem",
 flexShrink: 0,
 }}
 >
-<div style={{
-width: 48,
-height: 48,
-borderRadius: "12px",
-background: "#ffffff",
-display: "flex",
-alignItems: "center",
-justifyContent: "center",
-padding: "5px",
-flexShrink: 0,
-boxShadow: "0 0 0 1px rgba(255,255,255,0.08)",
-}}>
 <Image
-src="/Saaphzone logo.png"
+src="/logo.jpeg"
 alt="Saaphzone Technologies"
-width={38}
-height={38}
-style={{ objectFit: "contain", width: "100%", height: "100%" }}
+width={52}
+height={52}
+style={{ objectFit: "contain", flexShrink: 0 }}
 />
-</div>
 
           <div
             style={{

@@ -134,33 +134,21 @@ export default function WelcomeSplash() {
           opacity: 0.8,
         }} />
 
-        {/* Logo mark */}
+        {/* Logo mark — no background, renders great on dark */}
         <div style={{
-          width: 96, height: 96,
+          width: 120, height: 120,
           margin: "0 auto 1.75rem",
-          borderRadius: "24px",
-          background: "#ffffff",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          padding: "10px",
-          animation: "logoPulse 2.5s ease-in-out infinite",
           position: "relative",
           zIndex: 1,
+          animation: "logoPulse 2.5s ease-in-out infinite",
         }}>
-          {/* Glossy top sheen */}
-          <div aria-hidden style={{
-            position: "absolute", top: 0, left: "10%", right: "10%",
-            height: "40%", background: "linear-gradient(to bottom, rgba(255,255,255,0.3), transparent)",
-            borderRadius: "24px 24px 50% 50%", pointerEvents: "none",
-          }} />
           <Image
-            src="/Saaphzone logo.png"
+            src="/logo.jpeg"
             alt="Saaphzone Technologies"
-            width={76}
-            height={76}
+            width={120}
+            height={120}
             priority
-            style={{ objectFit: "contain", width: "100%", height: "100%", position: "relative", zIndex: 1 }}
+            style={{ objectFit: "contain", width: "100%", height: "100%" }}
           />
         </div>
 
