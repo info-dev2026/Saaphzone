@@ -129,35 +129,44 @@ href="/"
 style={{
 display: "flex",
 alignItems: "center",
-gap: "0px",
+gap: "12px",
 textDecoration: "none",
 marginBottom: "1rem",
 flexShrink: 0,
 }}
 >
-<Image
-src="/Saaphzone_logo.jpeg"
-alt="Saaphzone Technologies"
-width={76}
-height={76}
-style={{
-objectFit: "contain",
+<div style={{
+width: 48,
+height: 48,
+borderRadius: "12px",
+background: "#ffffff",
+display: "flex",
+alignItems: "center",
+justifyContent: "center",
+padding: "5px",
 flexShrink: 0,
-marginRight: "-10px",
-}}
+boxShadow: "0 0 0 1px rgba(255,255,255,0.08)",
+}}>
+<Image
+src="/Saaphzone logo.png"
+alt="Saaphzone Technologies"
+width={38}
+height={38}
+style={{ objectFit: "contain", width: "100%", height: "100%" }}
 />
+</div>
 
           <div
             style={{
               display: "flex",
               flexDirection: "column",
-              lineHeight: 1.15,
+              lineHeight: 1.2,
               flexShrink: 0,
             }}
           >
             <span
               style={{
-                fontSize: "1.45rem",
+                fontSize: "1.25rem",
                 fontWeight: 800,
                 color: "#ffffff",
                 fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif",
@@ -169,11 +178,11 @@ marginRight: "-10px",
 
             <span
               style={{
-                fontSize: "0.68rem",
+                fontSize: "0.62rem",
                 fontWeight: 600,
-                color: "#94a3b8",
+                color: "#64748b",
                 fontFamily: "'Plus Jakarta Sans', 'Inter', sans-serif",
-                letterSpacing: "0.22em",
+                letterSpacing: "0.2em",
                 textTransform: "uppercase",
               }}
             >
