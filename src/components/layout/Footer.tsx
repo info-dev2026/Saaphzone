@@ -55,8 +55,8 @@ const FacebookIcon = () => (
 );
 
 const FOOTER_SERVICES = [
-{ label: "Air Purifier", href: "/services/air-pollution" },
-{ label: "SPM (Dust Analyzer)", href: "/services/air-pollution/spm" },
+{ label: "Air Purifiers", href: "/services/air-purifier" },
+{ label: "Pollution Monitoring", href: "/services/pollution-monitoring" },
 { label: "BESS", href: "/services/bess" },
 { label: "Solar & Wind Energy", href: "/services/solar-wind" },
 { label: "EV Charger", href: "/services/software-development" },
