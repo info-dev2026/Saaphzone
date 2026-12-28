@@ -720,7 +720,7 @@ export default function ContactPage() {
 
               {[
                 { icon: <MapPin size={17} color="#38bdf8" />, label: "Address", value: "E-149, Phase 2, Mangolpuri Industrial Area, Delhi-110083" },
-                { icon: <Phone size={17} color="#38bdf8" />, label: "Phone", value: "+91 98182 19904" },
+                { icon: <Phone size={17} color="#38bdf8" />, label: "Phone", value: "+91 79828 33700", "9882810053" },
                 { icon: <Mail size={17} color="#38bdf8" />, label: "Email", value: "sales@saaphzone.com" },
                 { icon: <Clock size={17} color="#38bdf8" />, label: "Business Hours", value: "Mon – Sat: 10:00 AM – 6:00 PM IST" },
               ].map(({ icon, label, value }) => (
@@ -906,8 +906,8 @@ export default function ContactPage() {
           <h2 className="cp-band-title">Prefer to connect directly?</h2>
           <p className="cp-band-sub">Reach out on any channel — we&apos;re happy to help.</p>
           <div className="cp-band-links">
-            <a href="tel:+919818219904" className="cp-band-link">
-              <Phone size={16} /> +91 98182 19904
+            <a href="tel:+9179828 33700, 9882810053" className="cp-band-link">
+              <Phone size={16} /> +91 79828 33700, 9882810053
             </a>
             <a href="mailto:sales@saaphzone.com" className="cp-band-link">
               <Mail size={16} /> sales@saaphzone.com
