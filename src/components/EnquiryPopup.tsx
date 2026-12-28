@@ -126,24 +126,35 @@ export default function EnquiryPopup() {
             Let&apos;s talk
           </h3>
         </div>
-        <button
-          onClick={handleClose}
-          aria-label="Close"
-          style={{
-            background: "rgba(255,255,255,0.15)",
-            border: "none",
-            color: "white",
-            width: "32px",
-            height: "32px",
-            borderRadius: "8px",
-            cursor: "pointer",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-          }}
-        >
-          <X size={16} />
-        </button>
+
+<button
+  type="button"
+  onClick={(e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    handleClose();
+  }}
+  aria-label="Close enquiry popup"
+  style={{
+    background: "rgba(255,255,255,0.2)",
+    border: "none",
+    color: "white",
+    width: "36px",
+    height: "36px",
+    borderRadius: "8px",
+    cursor: "pointer",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    position: "relative",
+    zIndex: 200,
+    pointerEvents: "auto",
+    flexShrink: 0,
+  }}
+>
+  <X size={18} />
+</button>
+
       </div>
 
       {submitted ? (
