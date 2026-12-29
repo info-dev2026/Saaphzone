@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import {
@@ -135,13 +134,6 @@ marginBottom: "1rem",
 flexShrink: 0,
 }}
 >
-<Image
-src="/logo-transparent.png"
-alt="Saaphzone Technologies"
-width={52}
-height={52}
-style={{ objectFit: "contain", flexShrink: 0 }}
-/>
 
           <div
             style={{
