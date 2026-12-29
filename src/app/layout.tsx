@@ -1,8 +1,8 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
-import WelcomeSplash from "@/components/WelcomeSplash";
 import EnquiryPopup from "@/components/EnquiryPopup";
 
 export const metadata: Metadata = {
@@ -20,7 +20,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <WelcomeSplash />
         <Navbar />
         {children}
         <Footer />
